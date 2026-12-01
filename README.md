@@ -45,9 +45,11 @@ KOBE provides eight major functionalities:
 Download the KOBE software package and its Apptainer container image.
 
 - **KOBE software:** `KOBE_v1.0.0.zip`
-- **Apptainer container image:** Download link will be provided when the image is publicly available.
+- **Apptainer container image:** [`rna_editing.sif`](https://zenodo.org/records/24672870/files/rna_editing.sif?download=1)
 
-The Quick Test dataset is provided separately as `KOBE_Quick_Test_Data_v1.0.0.zip` and is also available in the repository under `test_data/`.
+The Quick Test dataset is provided separately as
+`KOBE_Quick_Test_Data_v1.0.0.zip` and is also available in the
+repository under `test_data/`.
 
 [GitHub Releases](https://github.com/mao1qaz/KOBE/releases)
 
@@ -88,9 +90,7 @@ conda create -y \
 conda activate apptainer-1.5.4
 ```
 
-The Apptainer environment should be activated before running KOBE commands that require the container.
-
-Download the KOBE container image and keep it in an accessible directory.
+After installing Apptainer, use the `rna_editing.sif` container image downloaded in Section 3.1. Keep the image in an accessible directory and specify its path using `--sif` where supported or the `RNA_EDITING_SIF` environment variable.
 
 ### 3.4. PATH Configuration
 
@@ -268,3 +268,9 @@ If you use KOBE in your research, please cite:
 ## 6. License
 
 KOBE is released under the [MIT License](LICENSE).
+
+## 7. User Manual
+
+For detailed command descriptions, parameter specifications,
+input and output formats, workflow explanations, and usage examples,
+see the [KOBE User Manual](docs/KOBE_User_Manual.md).
