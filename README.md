@@ -42,16 +42,11 @@ KOBE provides eight major functionalities:
 
 ### 3.1. Download KOBE
 
-Download the KOBE software package and its Apptainer container image.
+Download the KOBE software package and Quick Test dataset from [GitHub Releases](https://github.com/mao1qaz/KOBE/releases), and the Apptainer container image from Zenodo.
 
-- **KOBE software:** `KOBE_v1.0.0.zip`
-- **Apptainer container image:** [`rna_editing.sif`](https://zenodo.org/records/24672870/files/rna_editing.sif?download=1)
-
-The Quick Test dataset is provided separately as
-`KOBE_Quick_Test_Data_v1.0.0.zip` and is also available in the
-repository under `test_data/`.
-
-[GitHub Releases](https://github.com/mao1qaz/KOBE/releases)
+- **KOBE software:** `KOBE_v1.0.0.zip` ([GitHub Releases](https://github.com/mao1qaz/KOBE/releases)).
+- **Apptainer container image:** [`rna_editing.sif`](https://zenodo.org/records/24672870/files/rna_editing.sif?download=1) (Zenodo).
+- **Quick Test dataset:** `KOBE_Quick_Test_Data_v1.0.0.zip` ([GitHub Releases](https://github.com/mao1qaz/KOBE/releases)). The dataset is also available in the repository's `test_data/` directory.
 
 ### 3.2. Install KOBE
 
