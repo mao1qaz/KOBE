@@ -183,7 +183,7 @@ If all four checks pass, KOBE and its container environment are ready to use.
 
 ### 3.6. Running Long-running Commands in the Background
 
-For long-running analyses, KOBE commands can be executed in the background to prevent interruption when the terminal session is closed.
+For long-running analyses, KOBE commands can be detached from the terminal using `nohup` and `setsid`.
 
 **Recommended command format:**
 
@@ -221,7 +221,7 @@ Run the following commands from the project directory containing `test_data/`.
 PROJECT_DIR="$(pwd)"
 TEST_DATA="$PROJECT_DIR/test_data"
 OUT_DIR="$PROJECT_DIR/quick_test_output"
-SIF="/path/to/rna_editing_fonts.sif"
+SIF="/path/to/rna_editing.sif"
 
 mkdir -p "$OUT_DIR"
 ```
@@ -256,8 +256,6 @@ KOBE conserve_plot \
 ```
 
 The results are saved in `quick_test_output/`.
-
-For detailed instructions, parameter descriptions, and input/output formats, see the [KOBE User Manual](docs/KOBE_User_Manual.md).
 
 ## 5. Citation
 
